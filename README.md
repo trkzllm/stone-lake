@@ -1,5 +1,7 @@
 # Stone Lake
 
+A small low-poly game about throwing stones across a lake: charge a throw, hit the technique window, and score for the splash. Single player and two-player co-op.
+
 Небольшая игра про бросание камней в озеро: замах, техника, серия чистых бросков и счёт за всплеск. Есть одиночный режим и кооп на двоих.
 
 ![Gameplay](screenshots/01-gameplay.png)
